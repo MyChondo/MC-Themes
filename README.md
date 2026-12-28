@@ -46,7 +46,7 @@ Known limits:
 
 - The extension adds only stylesheets, theme metadata and labels: no API, no entry points, no access to records.
 - No external fonts, scripts or CDN requests in the browser.
-- The version check is made by the EspoCRM server (core code), not by the extension: one request a day to bshumylo.github.io with the extension name. GitHub sees the IP address of your server. To turn it off, clear the option in **Administration → Notifications** (this turns off the check for all extensions).
+- The version check is made by the EspoCRM server (core code), not by the extension: one request a day to mychondo.github.io with the extension name. GitHub sees the IP address of your server. To turn it off, clear the option in **Administration → Notifications** (this turns off the check for all extensions).
 - The uninstall script changes only theme fields that point to one of its themes.
 
 ## For developers
