@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.0.4
+
+### Fixed
+- Update notifications work again after the repository moved to the MyChondo organization on GitHub. `checkVersionUrl` is now `https://mychondo.github.io/MC-Themes/`. GitHub does not redirect the old Pages address, so versions installed with the old address show no new-version notice. Install this version once by hand; later notices then work.
+
 ## 1.0.3
 
 ### Added
